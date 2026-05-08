@@ -1,0 +1,38 @@
+name: Publish placeholders
+
+on:
+  push:
+    tags:
+      - "release-*"
+
+permissions:
+  contents: read
+  id-token: write
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        package:
+          - snoai
+          - snoai-cli
+          - snoai-llmix
+          - snoai-skills
+          - snoai-nodix
+          - snoai-nexus
+    steps:
+      - uses: actions/checkout@v4
+      - uses: astral-sh/setup-uv@v4
+        with:
+          python-version: "3.12"
+      - run: uv tool install build
+      - run: uv tool install twine
+      - working-directory: packages/${{ matrix.package }}
+        run: uv tool run --from build pyproject-build
+      - working-directory: packages/${{ matrix.package }}
+        run: uv tool run twine check dist/*
+      - uses: pypa/gh-action-pypi-publish@release/v1
+        with:
+          packages-dir: packages/${{ matrix.package }}/dist
