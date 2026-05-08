@@ -17,7 +17,6 @@ jobs:
       matrix:
         package:
           - snoai
-          - sno-llmix
           - sno-nodix
           - sno-nexus
           - sno-skillix

@@ -9,10 +9,11 @@ None of these packages contain functional code. Each is a single empty module wi
 | PyPI name | Module | Status | Notes |
 |-----------|--------|--------|-------|
 | [`snoai`](https://pypi.org/project/snoai/) | `snoai` | Reserved | Top-level brand namespace |
-| [`sno-llmix`](https://pypi.org/project/sno-llmix/) | `sno_llmix` | Reserved | If LLMix Python ever ships standalone |
 | [`sno-nodix`](https://pypi.org/project/sno-nodix/) | `sno_nodix` | Reserved | |
 | [`sno-nexus`](https://pypi.org/project/sno-nexus/) | `sno_nexus` | Reserved | |
 | [`sno-skillix`](https://pypi.org/project/sno-skillix/) | `sno_skillix` | Reserved | |
+
+> Note: `sno-llmix` was originally on this list as a placeholder, but is reserved for the standalone LLMix Python release rather than being squatted here.
 
 For SnoAI's actually-shipping software, see other repos under [github.com/sno-ai](https://github.com/sno-ai) — notably [`mda-config`](https://github.com/sno-ai/mda-config) (`@snoai/mda-config` on npm, `snoai-mda-config` on PyPI).
 
