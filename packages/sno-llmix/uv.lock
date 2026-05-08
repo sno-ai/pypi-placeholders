@@ -3,6 +3,6 @@ revision = 3
 requires-python = ">=3.8"
 
 [[package]]
-name = "snoai-nodix"
+name = "sno-llmix"
 version = "0.0.1"
 source = { editable = "." }

@@ -1,8 +1,8 @@
-# snoai-nexus
+# sno-nexus
 
 PyPI namespace placeholder reserved by **SnoAI**.
 
-This package contains no functional code. It exists to prevent typosquatting on the `snoai-nexus` name.
+This package contains no functional code. It exists to prevent typosquatting on the `sno-nexus` name.
 
 For SnoAI's published software, see [github.com/sno-ai](https://github.com/sno-ai).
 

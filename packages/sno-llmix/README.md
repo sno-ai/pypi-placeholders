@@ -1,8 +1,8 @@
-# snoai-cli
+# sno-llmix
 
 PyPI namespace placeholder reserved by **SnoAI**.
 
-This package contains no functional code. It exists to prevent typosquatting on the `snoai-cli` name.
+This package contains no functional code. It exists to prevent typosquatting on the `sno-llmix` name.
 
 For SnoAI's published software, see [github.com/sno-ai](https://github.com/sno-ai).
 

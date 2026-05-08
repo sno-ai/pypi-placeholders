@@ -8,12 +8,11 @@ None of these packages contain functional code. Each is a single empty module wi
 
 | PyPI name | Module | Status | Notes |
 |-----------|--------|--------|-------|
-| [`snoai`](https://pypi.org/project/snoai/) | `snoai` | Reserved | Top-level namespace |
-| [`snoai-cli`](https://pypi.org/project/snoai-cli/) | `snoai_cli` | Reserved | |
-| [`snoai-llmix`](https://pypi.org/project/snoai-llmix/) | `snoai_llmix` | Reserved | If LLMix Python ever ships standalone |
-| [`snoai-skills`](https://pypi.org/project/snoai-skills/) | `snoai_skills` | Reserved | |
-| [`snoai-nodix`](https://pypi.org/project/snoai-nodix/) | `snoai_nodix` | Reserved | |
-| [`snoai-nexus`](https://pypi.org/project/snoai-nexus/) | `snoai_nexus` | Reserved | |
+| [`snoai`](https://pypi.org/project/snoai/) | `snoai` | Reserved | Top-level brand namespace |
+| [`sno-llmix`](https://pypi.org/project/sno-llmix/) | `sno_llmix` | Reserved | If LLMix Python ever ships standalone |
+| [`sno-nodix`](https://pypi.org/project/sno-nodix/) | `sno_nodix` | Reserved | |
+| [`sno-nexus`](https://pypi.org/project/sno-nexus/) | `sno_nexus` | Reserved | |
+| [`sno-skillix`](https://pypi.org/project/sno-skillix/) | `sno_skillix` | Reserved | |
 
 For SnoAI's actually-shipping software, see other repos under [github.com/sno-ai](https://github.com/sno-ai) — notably [`mda-config`](https://github.com/sno-ai/mda-config) (`@snoai/mda-config` on npm, `snoai-mda-config` on PyPI).
 

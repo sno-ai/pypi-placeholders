@@ -3,7 +3,7 @@ requires = ["hatchling"]
 build-backend = "hatchling.build"
 
 [project]
-name = "snoai-skills"
+name = "sno-skillix"
 version = "0.0.1"
 description = "Namespace placeholder reserved by SnoAI. Not a functional package."
 readme = "README.md"
@@ -23,4 +23,4 @@ Source = "https://github.com/sno-ai/pypi-placeholders"
 Issues = "https://github.com/sno-ai/pypi-placeholders/issues"
 
 [tool.hatch.build.targets.wheel]
-packages = ["src/snoai_skills"]
+packages = ["src/sno_skillix"]
